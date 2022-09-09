@@ -1,0 +1,70 @@
+# Instruções para instalação
+
+Para instalar o pacote "styled-components" pelo Gerenciador de Pacotes npm, precisamos:
+1. Abrir o Visual Studio Code
+1. Instalar o pacote, digitando no console `npm install --save styled-components`.
+
+# Instruções para utilização
+
+Sempre que for usar uma função do pacote styled-components em algum arquivo, devemos colocar no início do arquivo: ``` import { *nome da função usada* } from 'styled-components' ```
+
+# Introdução
+
+Com este pacote, conseguimos criar componentes de React já atribuindo que estilo de CSS eles terão.
+
+Por exemplo:
+```const Title = styled.h1`color:red;`;```
+está informando que o componente "Title" sempre será um h1 com o estilo ```color:red```. 
+
+Obs.: As classes criadas no código CSS não têm os nomes que demos no css-in-js, porque o styled-components usa nomes únicos (por exemplo "sc-runner-484" ou "cNZOxF") para evitar possíveis conflitos.
+
+# Usando props:
+
+"props" é o conjunto de todas as propriedades do elemento. Podemos criar propriedades novas quando declararmos o elemento, por exemplo, ```<MeuBotao cor='azul'></MeuBotao>``` cria uma propriedade "cor" com o valor "azul" que não vai ser usada pelo html em si, mas que podemos acessar pelo css-in-js.
+
+Para acessar pelo css-in-js, fazemos, por exemplo:
+
+```const MeuBotao = styled.button `background-color:${props =>props.cor?props.cor:"white"};` ```
+
+Isso faz com que o css do MeuBotao tenha a cor de fundo (`background-color`) como o resultado da função `props =>props.cor?props.cor:"white"`, ou seja, se a propriedade "cor" for definida, ela será a cor de fundo; e, se não for, o fundo será branco.
+
+Obs.: A propriedade que dá o conteúdo de dentro do elemento é chamada de `children`. Assim, se temos no html um div: `<div>Casa</div>`, então podemos acessar o interior do div (no caso, a palavra "Casa") fazendo `props.children` .
+
+# Usando herança:
+
+Podemos fazer uma classe herdar de outra, da seguinte forma:
+
+1. Definimos a primeira classe:
+```const MeuBotao = styled.button `font-size:1em; color: blue; background-color:pink` ```
+
+2. Definimos a segunda classe, não como um botão, mas como um MeuBotao:
+```const MeuBotaoBranco = styled(MeuBotao) `background-color:white` ```
+
+Este segundo botão é um MeuBotao, mas que tem uma propriedade extra, que inclusive sobrescreve a propriedade do MeuBotao original.
+Podemos criar várias subclasses de MeuBotao, todas elas têm as propriedades do MeuBotao, mas sobrescrevendo as coisas que definirmos nela.
+
+Num html, por exemplo:
+
+```xhtml 
+<MeuBotao>Meu botão</MeuBotao>
+<MeuBotaoBranco>Meu botão branco</MeuBotaoBranco>
+```
+
+O primeiro botão tem as características "`font-size:1em; color: blue; background-color:pink`" e o segundo tem as mesmas, porém com "`background-color:white`" (que sobrescreve a "`background-color:pink`").
+
+# Usando a classe "MeuBotao" em mais de um tipo de elemento (por exemplo, button e a)
+
+Mesmo que definamos o MeuBotao normalmente, para "button":
+```const MeuBotao = styled.button `font-size:1em; color: blue; background-color:pink` ```
+
+Podemos criar um link (ou seja, um "a") que tenha o mesmo estilo que o MeuBotao, usando o "as" da seguinte forma:
+```xhtml
+   <MeuBotao>Botão com o estilo do MeuBotao</MeuBotao>
+   <MeuBotao as="a" href="#">Link com o mesmo estilo</MeuBotao>
+```
+
+Obs.: Também podemos usar o "as" para componentes que criamos (ou seja, para outras classes).
+
+****[EM CONSTRUÇÃO]****
+
+
