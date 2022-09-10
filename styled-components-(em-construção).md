@@ -10,7 +10,9 @@ Sempre que for usar uma função do pacote styled-components em algum arquivo, d
 
 # Introdução
 
-Com este pacote, conseguimos criar componentes de React já atribuindo que estilo de CSS eles terão.
+De um modo geral, o css-in-js é utilizado para gerenciar código CSS por meio da linguagem JavaScript, ou seja, podemos definir o conteúdo CSS usando JS. As bibliotecas mais comuns para essa abordagem são styled-components, Emotion e JSS. Algumas vantagens do seu uso é que podemos "anexar" estilos diretamente aos componentes, sem se preocupar com nomes, o que não ocorre com CSS; além disso, é permitido aplicar estilos em componentes personalizados e também utilizar alguns recursos de JS, como ternários, acesso a propriedades, matemática etc. 
+
+Em suma, com o styled-components conseguimos criar componentes de React já atribuindo que estilo de CSS eles terão.
 
 Por exemplo:
 
