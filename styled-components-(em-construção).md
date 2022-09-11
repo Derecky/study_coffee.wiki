@@ -94,6 +94,33 @@ Podemos criar um link (ou seja, um "a") que tenha o mesmo estilo que o MeuBotao,
 
 Obs.: Também podemos usar o "as" para componentes que criamos (ou seja, para outras classes).
 
+# Estados
+
+Podemos usar "estados" para mudar propriedades, estilos ou mesmo o conteúdo (children) dos elementos. Para isso, primeiro definimos o estado `state`, um conjunto de propriedades, como o `props`, mas que só pode ser modificado pelos métodos do próprio componente (acessado como `this.state.(nomedapropriedade)`).
+
+No exemplo abaixo, criamos o `state` com a propriedade `count` definida inicialmente como `0`. Fazemos isso escrevendo `state = {count:0}` dentro da classe, este é o construtor do state.
+
+```
+import React from 'react';
+import styled from 'styled-components'
+const MeuContador = styled.div `color:orange`
+const MeuParagrafo = styled.p `color:blue`
+const MeuBotao = styled.button `color:pink`
+
+export default class Counter extends React.Component 
+	{state = {count:0};
+	 incremento = (() => this.setState({ count: this.state.count -1 }));
+	 decremento = (() => this.setState({ count: this.state.count +1 }));
+	 
+	render() {return (<Counter>
+				<MeuParagrafo>{this.state.count}</MeuParagrafo>
+				<MeuBotao onClick={this.incremento}>+</MeuBotao>
+				<MeuBotao onClick={this.decremento}>-</MeuBotao>
+			  </Counter>);
+		  }
+	 }
+```	 
+
 ****[EM CONSTRUÇÃO]****
 
 
