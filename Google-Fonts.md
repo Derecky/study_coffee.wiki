@@ -15,3 +15,11 @@ Para o nosso projeto atual, o código (já corrigido) será:
 
 E deverá ser colocado no arquivo src/pages/_documents.tsx , dentro da tag `<Head>`
 
+# As fontes no css devem ser declaradas como:
+
+Roboto:
+`font-family: 'Roboto', sans-serif;`
+e
+Balloo 2:
+`font-family: 'Baloo 2', cursive;`
+
