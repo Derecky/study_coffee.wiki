@@ -10,17 +10,17 @@ Cada componente primitivo deve ser instalado separadamente. Por exemplo:
 A lista completa de primitivos é:
 Accordion, Alert Dialog, Aspect Ratio, Avatar, Carousel (em breve) , Checkbox, Collapsible, Context Menu, Dialog, Dropdown Menu, Hover Card, Label, Menubar (em breve), Navigation Menu, Popover, Progress, Radio Group, Scroll Area, Select, Separator, Slider, Switch, Tabs, Toast, Toggle, Toggle Group, Toolbar, Tooltip.
 
-Como utilizar os unstyles components?
+## Como utilizar os unstyles components?
 
 No arquivo `Popover.tsx`, precisamos:
 
-Importar o estilo e o componente primitivo que será utilizado (por exemplo, a Popover)
+* Importar o estilo e o componente primitivo que será utilizado (por exemplo, a Popover)
 `
 import { PopoverContainer } from './styles'
 import * as PopoverPrimitive from '@radix-ui/react-popover';
 `
 
-Exportar a Popover e seus pedaços. Neste exemplo, PopoverPrimitive.Trigger é o botão que chama a Popover e o PopoverPrimitive.Content é o conteúdo da Popover.
+* Exportar a Popover e seus pedaços. Neste exemplo, PopoverPrimitive.Trigger é o botão que chama a Popover e o PopoverPrimitive.Content é o conteúdo da Popover.
 `
 export const Popover = PopoverPrimitive.Root;
 export const PopoverTrigger = PopoverPrimitive.Trigger;
@@ -29,7 +29,7 @@ export const PopoverContent = PopoverPrimitive.Content;
 
 No arquivo do componente que estamos criando:
 
-Importar o arquivo com a Popover
+* Precisamos importar o arquivo com a Popover
 `
 import {
   Popover,
@@ -38,7 +38,7 @@ import {
 } from 'your-components/Popover';
 `
 
-Usar no componente desta forma
+* E usar no componente, desta forma:
 `
 function MeuComponente() {
   return (
@@ -50,14 +50,16 @@ function MeuComponente() {
 }
 `
 
-A lista de unstyled componentes é bem grande. Para o nosso projeto, podem ser úteis:
-Hover Card, Select, Dialog, Acessible Icon. 
+Obs.: A lista de unstyled componentes é bem grande. Para o nosso projeto, provavelmente serão úteis:
+* Hover Card, 
+* Select, 
+* Dialog, 
+*Acessible Icon. 
 
-# Utilização dele no nosso projeto
+# Argumentos para a utilização dele no nosso projeto
 
 Uma vantagem desta biblioteca é que ela nos proporciona uma variedade de componentes que podem ser úteis e que não são nativos do html e que melhoram a experiência do usuário. Além disso, todos os estilos de todos os componentes são possíveis de alteração pelo desenvolvedor, o que torna a biblioteca compatível com qualquer design.
 
 Todos os componentes desta biblioteca também são voltados à acessibilidade sem que precisemos fazer essas alterações manualmente. Eles seguem a especificação técnica WEB-ARIA (Web Accessibility Initiative - Accessible Rich Internet Applications), que foi especialmente desenhada para aumentar a acessibilidade das páginas, em particular, de conteúdo dinâmico e componentes UI.
 
 A propriedade `asChild` também nos permite usar parte dos componentes da biblioteca dentro dos nossos próprios componentes.
-
