@@ -6,6 +6,8 @@
 
 * [Phosphor Icons](https://github.com/Derecky/study_coffee/wiki/%C3%8Dcones-do-Study-Coffee) 
 
+* [Radix](https://github.com/Derecky/study_coffee/wiki/Biblioteca-Radix)
+
 # Components
 
 * [IconButton](https://github.com/Derecky/study_coffee/wiki/IconButton)
