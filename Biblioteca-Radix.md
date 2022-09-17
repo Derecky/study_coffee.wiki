@@ -1,4 +1,3 @@
-# Biblioteca Radix 
 Uma biblioteca com componentes de interface de usuário para designs de qualidade e acessíveis.
 
 ## Como instalar?
