@@ -54,7 +54,7 @@ Obs.: A lista de unstyled componentes é bem grande. Para o nosso projeto, prova
 * Hover Card, 
 * Select, 
 * Dialog, 
-*Acessible Icon. 
+* Acessible Icon. 
 
 # Argumentos para a utilização dele no nosso projeto
 
