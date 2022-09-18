@@ -103,9 +103,10 @@ No exemplo abaixo, criamos o `state` com a propriedade `count` definida inicialm
 ```javascript
 import React from 'react';
 import styled from 'styled-components'
-const MeuContador = styled.div `color:orange`
-const MeuParagrafo = styled.p `color:blue`
-const MeuBotao = styled.button `color:pink`
+
+const MeuContador = styled.div `color: orange`
+const MeuParagrafo = styled.p `color: blue`
+const MeuBotao = styled.button `color: pink`
 
 export default class Counter extends React.Component {
     state = { count:0 };
