@@ -9,5 +9,6 @@
 * [Styled components](https://github.com/Derecky/study_coffee/wiki/styled-components-(em-constru%C3%A7%C3%A3o))
 
 # Components
-
 * [IconButton](https://github.com/Derecky/study_coffee/wiki/IconButton)
+
+* [IconFeatures](https://github.com/Derecky/study_coffee/wiki/IconFeatures)
