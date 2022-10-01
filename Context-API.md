@@ -14,7 +14,7 @@ import { createContext } from "react";
 const CartContext = createContext({cart})
 ```
 
-# Provedor:
+# Utilização do provedor:
 Logo após, será necessário criar um provedor, que será responsável por passar as informações para todos os componentes que as utilizarão. Através da utilização da tag do provedor envolvendo os componentes que utilizarão seus dados, é possível passar as informações para todos os componentes envolvidos por ela, sendo o valor do contexto determinado pela prop value definida no provedor:
 
 ```javascript
