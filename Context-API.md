@@ -54,4 +54,4 @@ Facilita a reutilização de dados (constantes, funções, estados, etc.)
 Aumento na complexidade inicial do código.
 Quando utilizado desnecessária e demasiadamente pode aumentar a complexidade do código.
 
-***EM CONSTRUÇÃO***
+****[EM CONSTRUÇÃO]****
