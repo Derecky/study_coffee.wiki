@@ -1,10 +1,10 @@
-#O que é o Redux?
+# O que é o Redux?
 É uma implementação de uma arquitetura de software chamada flux.
 
-#Como instalar Redux?
+# Como instalar Redux?
 npm install redux
 
-#Como utilizar?
+# Como utilizar?
 
 ```javascript
 import { createStore } from 'redux'
@@ -29,18 +29,18 @@ store.dispatch({ type: 'counter/decremented' })
 Nesse caso o store.dispatch(imcremented({ type: 'counter/incremented' })) estaria incrementando o valor do estado em +1 e o store.dispatch(deremented({ type: 'counter/decremented' })) estaria decrementando o valor do estado em -1.
 
 
-#O que é a arquitetura flux?
+# O que é a arquitetura flux?
 É uma estrutura que indica como devemos estruturar a aplicação. Os dados são separados em uma store que podem ser lidos pelos componentes de renderização e que podem também interagir com eles através do dispatcher.
 
-#O que é Redux Toolkit?
+# O que é Redux Toolkit?
 É uma biblioteca oficialmente recomendada, para gerenciamento do redux na aplicação.
 
-#Como instalar?
+# Como instalar?
 ```javascript
 npm install @reduxjs/toolkit
 ```
 
-#Como utilizar?
+# Como utilizar?
 ```javascript
 import { createStore, configureStore } from '@reduxjs/toolkit'
 
