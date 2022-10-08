@@ -8,6 +8,8 @@
 
 * [Radix](https://github.com/Derecky/study_coffee/wiki/Biblioteca-Radix)
 
+* [Redux](https://github.com/Derecky/study_coffee/wiki/Redux)
+
 * [Styled components](https://github.com/Derecky/study_coffee/wiki/styled-components-(em-constru%C3%A7%C3%A3o))
 
 # Components
