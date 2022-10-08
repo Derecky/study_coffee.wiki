@@ -8,7 +8,6 @@ npm install redux
 
 ```javascript
 import { createStore } from 'redux'
-```
 
 function counterReducer = (state = {counter: 0}, action) => {
 switch (action.type) {
@@ -37,11 +36,13 @@ Nesse caso o store.dispatch(imcremented({ type: 'counter/incremented' })) estari
 É uma biblioteca oficialmente recomendada, para gerenciamento do redux na aplicação.
 
 # Como instalar?
+
 ```javascript
 npm install @reduxjs/toolkit
 ```
 
 # Como utilizar?
+
 ```javascript
 import { createStore, configureStore } from '@reduxjs/toolkit'
 
