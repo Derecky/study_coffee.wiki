@@ -8,6 +8,7 @@ npm install redux
 
 ```javascript
 import { createStore } from 'redux'
+```
 
 function counterReducer = (state = {counter: 0}, action) => {
 switch (action.type) {
