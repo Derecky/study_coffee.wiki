@@ -2,7 +2,9 @@
 É uma implementação de uma arquitetura de software chamada flux.
 
 # Como instalar Redux?
+```
 npm install redux
+```
 
 # Como utilizar?
 
