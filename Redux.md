@@ -39,7 +39,7 @@ Nesse caso o store.dispatch(imcremented({ type: 'counter/incremented' })) estari
 
 # Como instalar?
 
-```javascript
+```
 npm install @reduxjs/toolkit
 ```
 
