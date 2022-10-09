@@ -31,7 +31,7 @@ function Component1() {
 ```
 
 # Utilização do useContext:
-O useContext é um Hook responsável por acessar um contexto em um componente filho, aceitando o objeto do contexto retornado pelo createContext, retornando o valor atual do contexto. Para utilizá-lo é necessário fazer sua importação, e defini-lo através do useContext() e definir como seu argumento o objeto do contexto em si:
+O ```useContext``` é um Hook responsável por acessar um contexto em um componente filho, aceitando o objeto do contexto retornado pelo ```createContext```, retornando o valor atual do contexto. Para utilizá-lo é necessário fazer sua importação, e defini-lo através do ```useContext()``` e definir como seu argumento o objeto do contexto em si:
 
 ```javascript
 import { useState, createContext, useContext } from "react";
