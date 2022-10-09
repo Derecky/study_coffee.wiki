@@ -12,18 +12,21 @@ npm install redux
 import { createStore } from 'redux'
 
 function counterReducer = (state = {counter: 0}, action) => {
-switch (action.type) {
-case ‘increment’ :
- return{ counter: state.value +1}
-case ‘decrement’:
-return { counter: state.value -1}
-default:
-return state
+    switch (action.type) {
+        case ‘increment’ :
+            return{ counter: state.value +1}
+        case ‘decrement’:
+            return { counter: state.value -1}
+
+        default:
+            return state
 }
 }
+
 Let store = createStore(counterReducer)
 
 store.subscribe(() => console.log(store.getState()))
+
 store.dispatch( { type: 'counter/incremented' } )
 store.dispatch({ type: 'counter/decremented' })
 ```
@@ -49,20 +52,20 @@ npm install @reduxjs/toolkit
 import { createStore, configureStore } from '@reduxjs/toolkit'
 
 const counterStore = createStore({
-  name: 'counter',
-  initialState: {
+    name: 'counter',
+    initialState: {
     value: 0
   },
-  reducers: {
-    incremented: state => { state.value += 1 },
-    decremented: state => { state.value -= 1 }
+    reducers: {
+        incremented: state => { state.value += 1 },
+        decremented: state => { state.value -= 1 }
   }
 })
 
 export const { incremented, decremented } = counterStore.actions
 
 const store = configureStore({
-  reducer: counterSlice.reducer
+    reducer: counterSlice.reducer
 })
 
 store.subscribe(() => console.log(store.getState()))
