@@ -74,4 +74,4 @@ store.dispatch(incremented())
 store.dispatch(decremented())
 ```
 
-Nesse caso, assim como no exemplo do redux, o store.dispatch(imcremented()) estaria incrementando o valor do estado em +1 e o store.dispatch(deremented()) estaria decrementando o valor do estado em -1, a diferença está na simplificação do código, como no exemplo mais simples de não precisar digitar o tipo da função repetidamente.
+Nesse caso, assim como no exemplo do redux, o ```store.dispatch(imcremented())``` estaria incrementando o valor do estado em +1 e o ```store.dispatch(decremented()```) estaria decrementando o valor do estado em -1, a diferença está na simplificação do código, como no exemplo mais simples de não precisar digitar o tipo da função repetidamente.
