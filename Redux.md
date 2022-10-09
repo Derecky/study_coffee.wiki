@@ -31,7 +31,7 @@ store.dispatch( { type: 'counter/incremented' } )
 store.dispatch({ type: 'counter/decremented' })
 ```
 
-Nesse caso o store.dispatch(imcremented({ type: 'counter/incremented' })) estaria incrementando o valor do estado em +1 e o store.dispatch(deremented({ type: 'counter/decremented' })) estaria decrementando o valor do estado em -1.
+Nesse caso o ```store.dispatch(incremented({ type: 'counter/incremented' }))``` estaria incrementando o valor do estado em +1 e o ```store.dispatch(deremented({ type: 'counter/decremented' }))``` estaria decrementando o valor do estado em -1.
 
 
 # O que é a arquitetura flux?
@@ -74,4 +74,4 @@ store.dispatch(incremented())
 store.dispatch(decremented())
 ```
 
-Nesse caso, assim como no exemplo do redux, o ```store.dispatch(imcremented())``` estaria incrementando o valor do estado em +1 e o ```store.dispatch(decremented()```) estaria decrementando o valor do estado em -1, a diferença está na simplificação do código, como no exemplo mais simples de não precisar digitar o tipo da função repetidamente.
+Nesse caso, assim como no exemplo do redux, o ```store.dispatch(incremented())``` estaria incrementando o valor do estado em +1 e o ```store.dispatch(decremented()```) estaria decrementando o valor do estado em -1, a diferença está na simplificação do código, como no exemplo mais simples de não precisar digitar o tipo da função repetidamente.
